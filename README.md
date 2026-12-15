@@ -2,7 +2,7 @@
 
 **What it is:** A one-page website that helps you decide whether to sell a stock or other asset yet. You fill in your position, work through a checklist of 106 sell factors, and get a clear verdict with suggested next steps.
 
-**Live site:** [To add — your .tech address, once you have picked and connected the domain]
+**Live site:** (https://shouldisell.tech/)
 
 **Repo:** https://github.com/codechancellorbuilder/ShouldIsell
 
@@ -52,11 +52,11 @@ The short version behind the whole list: most good sells come down to one of thr
 
 There is no AI built into the page, by design — a live AI would need a paid API key stored in the page.
 
-Instead, the **Copy the AI packet** button assembles everything you entered — your position, the factors you ticked grouped by area, your notes, the verdict, and the suggested actions — plus a short brief for an AI. You can view the packet on the page, copy it, or download it as a text file, then paste it into any AI chat for a fuller summary and suggested courses of action. Same result, no key and no cost.
+Instead, the **Copy the AI packet** button assembles everything you entered — your position, the factors you ticked grouped by area, your notes, the verdict, and the suggested actions — plus a short brief for an AI. You can view the packet on the page, copy it, or download it as a text file, then paste it into any AI chat for a fuller summary and suggested courses of action. Same result, no key and no cost. User gets the flexibility of where they run this data after onboarding all this key information into the website.
 
 ## AI-assistance disclosure
 
-Built with AI assistance from Muse (Meta). Human-directed: Timmay designed the product, specified every feature, tested it, and made all content and design decisions.
+Built with AI assistance from Muse (Meta). Human-directed: I designed the product, specified every feature, tested it, and made all content and design decisions.
 
 ## Privacy and cost
 
@@ -71,10 +71,3 @@ Built with AI assistance from Muse (Meta). Human-directed: Timmay designed the p
 ## Status and what's next
 
 **Status:** Built and checked on desktop and mobile. The position math, the checklist filter, the verdict at each level, and the AI packet (view, copy, and start-over) were all tested and work.
-
-**What's next:**
-
-1. Pick a .tech domain, deploy the single `index.html` file, and add the live address and repo link at the top of this README.
-2. Test the live site on a phone in a fresh browser.
-3. Submit it to the .tech No Excuses Fund as a second, materially distinct project — deadline December 15, 2026 (US Pacific time).
-4. Possible improvement: remember ticks and entries between visits, so closing the page does not clear them.
